@@ -1,0 +1,13 @@
+# Apache binaries — large .exe and .dll files, not needed in source control
+bin/
+
+# Apache logs
+logs/
+
+# Apache lock and pid files
+*.pid
+*.lock
+
+# Compiled Java class files (already compiled, source included)
+cgi-bin/classes/*.class
+htdocs/WebTours/classes/*.class
